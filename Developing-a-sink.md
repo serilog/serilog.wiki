@@ -76,6 +76,20 @@ var log = new LoggerConfiguration()
     .CreateLogger();
 ```
 
+### Releasing resources
+
+If the sink implements `IDisposable`, Serilog will call its `Dispose()` method when either `Log.CloseAndFlush()` is called (when using the static `Log` class), or the `Logger` writing to the sink is disposed directly.
+
+### Handling errors and exceptions
+
+If a sink cannot accept/successfully process an event, it can (and should) throw an exception from `Emit()` to notify Serilog of this. Serilog will suppress the exception and write a standard diagnostic message to `SelfLog`, unless the sink is configured explicitly for auditing.
+
+Sinks can additionally write diagnostic messages to `SelfLog`, however this should be done sparingly to avoid adverse performance impact.
+
+### Threading
+
+Sinks must be completely thread-safe once constructed, and accept calls to `Emit()` on any thread. Serilog will invoke `Emit()` concurrently.
+
 ## Full Sample
 
 Below is the full example code as a console app.
