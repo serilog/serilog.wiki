@@ -46,7 +46,7 @@ Log.Information("The time is {Now}", DateTime.Now);
 
 **Property Naming** - Property names should use `PascalCase` for consistency with other code and libraries from the Serilog ecosystem.
 
-While accepted by Serilog, `dashed-names` are not compatible with many back-end data stores and so are strongly discouraged.
+The message template syntax is specified at [messagetemplates.org](https://messagetemplates.org/).
 
 ## Log Event Levels
 
