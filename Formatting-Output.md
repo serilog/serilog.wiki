@@ -120,8 +120,8 @@ public class Program
     {
         var formatter = new CustomDateFormatter("dd-MMM-yyyy", new CultureInfo("en-AU"));
         Log.Logger = new LoggerConfiguration() 
-            .WriteTo.Console(formatProvider: new CultureInfo("en-AU")) //Console1
-            .WriteTo.Console(formatProvider: formatter)                //Console2
+            .WriteTo.Console(formatProvider: new CultureInfo("en-AU")) // Console 1
+            .WriteTo.Console(formatProvider: formatter)                // Console 2
             .CreateLogger();
 
         var exampleUser = new User { Id = 1, Name = "Adam", Created = DateTime.Now };
@@ -135,6 +135,6 @@ public class Program
 The following is the output of the above example, with two consoles sinks configured.
 
 ```
-Created User {Id=1, Name="Adam", Created=17/05/2018 7:08:44 PM} on 17/05/2018 7:08:44 PM // Console1
-Created {"Id": 1, "Name": "Adam", "Created": "2018-05-17T19:08:44.0500574+10:00", "$type": "User"} on 17-May-2018 7:08:44 PM // Console2
+[13:57:12 INF] Created {"Id": 1, "Name": "Adam", "Created": "2020-09-01T13:56:59.7803740-05:00", "$type": "User"} on 1/09/2020 1:57:12 PM
+[13:57:12 INF] Created {"Id": 1, "Name": "Adam", "Created": "2020-09-01T13:56:59.7803740-05:00", "$type": "User"} on 01-Sep-2020 1:57:12 PM
 ```
