@@ -7,7 +7,6 @@ More sinks can be found by searching within the [`serilog` tag on NuGet](https:/
 
 | Sink Name  | `WriteTo.*` | Package |
 | ------------- | ------------- | ------------- | 
-[Akka Actor](https://github.com/CogniStreamer/serilog-sinks-akkaactor) | `AkkaActor` | [Serilog.Sinks.AkkaActor](https://www.nuget.org/packages/Serilog.Sinks.AkkaActor) <br/> ![NuGet Version](https://buildstats.info/nuget/Serilog.Sinks.AkkaActor)  |
 [Amazon CloudWatch](https://github.com/Cimpress-MCP/serilog-sinks-awscloudwatch) | `AmazonCloudWatch` | [Serilog.Sinks.AwsCloudWatch](https://www.nuget.org/packages/Serilog.Sinks.AwsCloudWatch) <br/>  ![NuGet Version](https://buildstats.info/nuget/Serilog.Sinks.AwsCloudWatch)  |
 [Amazon DynamoDB](https://github.com/serilog/serilog-sinks-dynamodb) | `DynamoDB` | [Serilog.Sinks.DynamoDB](https://nuget.org/packages/serilog.sinks.dynamodb) <br/>  ![NuGet Version](https://buildstats.info/nuget/serilog.sinks.dynamodb)  | 
 [Amazon Kinesis](https://github.com/serilog/serilog-sinks-amazonkinesis) | `AmazonKinesis` | [Serilog.Sinks.AmazonKinesis](https://nuget.org/packages/serilog.sinks.amazonkinesis) <br/>  ![NuGet Version](https://buildstats.info/nuget/serilog.sinks.amazonkinesis)  | 
