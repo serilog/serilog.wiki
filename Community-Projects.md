@@ -20,6 +20,7 @@ Community projects extend Serilog with new features and integrate it with other 
 | <img src="https://serilog.net/images/serilog-community-nuget.png" width="100px"> | [Prism.Logging.Serilog](https://github.com/augustoproiete/prism-logging-serilog/) |  Integrates Serilog with the Prism library for WPF, UWP, and Xamarin Forms |
 | <img src="https://serilog.net/images/serilog-community-nuget.png" width="100px"> | [Serilog.Enrichers.Sensitive](https://github.com/sandermvanvliet/Serilog.Enrichers.Sensitive) | Mask sensitive data using a Serilog enricher |
 | <img src="https://raw.githubusercontent.com/augustoproiete/exceldna-diagnostics-serilog/master/assets/exceldna-diagnostics-serilog-nuget.png" width="100px"> | [ExcelDna.Diagnostics.Serilog](https://github.com/augustoproiete/exceldna-diagnostics-serilog) | Integrates Excel-DNA Diagnostic Logging with Serilog within an Excel-DNA add-in |
+| <img src="https://user-images.githubusercontent.com/177608/98581159-726bb700-2297-11eb-8b9d-11fd4ef48a7d.png" width="100px"> | [Akka.Logger.Serilog](https://github.com/akkadotnet/Akka.Logger.Serilog) | Integrates Serilog with Akka.NET |
 
 ## Can I list my project?
 
