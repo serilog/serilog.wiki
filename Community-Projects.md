@@ -19,6 +19,7 @@ Community projects extend Serilog with new features and integrate it with other 
 | <img src="https://raw.githubusercontent.com/warrenbuckley/Compact-Log-Format-Viewer/master/LogViewer.Client/build/logo.png?v=2" width="100px"> | [Compact Log Format Viewer](https://github.com/warrenbuckley/Compact-Log-Format-Viewer) |  A cross-platform app for reading and querying Serilog's JSON/CLEF file format |
 | <img src="https://serilog.net/images/serilog-community-nuget.png" width="100px"> | [Prism.Logging.Serilog](https://github.com/augustoproiete/prism-logging-serilog/) |  Integrates Serilog with the Prism library for WPF, UWP, and Xamarin Forms |
 | <img src="https://serilog.net/images/serilog-community-nuget.png" width="100px"> | [Serilog.Enrichers.Sensitive](https://github.com/sandermvanvliet/Serilog.Enrichers.Sensitive) | Mask sensitive data using a Serilog enricher |
+| <img src="https://raw.githubusercontent.com/augustoproiete/exceldna-diagnostics-serilog/master/assets/exceldna-diagnostics-serilog-nuget.png" width="100px"> | [ExcelDna.Diagnostics.Serilog](https://github.com/augustoproiete/exceldna-diagnostics-serilog) | Integrate Excel-DNA Diagnostic Logging with your Serilog logging pipeling within your Excel-DNA add-in |
 
 
 ## Can I list my project?
