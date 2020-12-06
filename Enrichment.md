@@ -63,3 +63,4 @@ Other interesting enrichers:
  - [Serilog.Exceptions](https://github.com/RehanSaeed/Serilog.Exceptions) - `WithExceptionDetails()` adds additional structured properties from exceptions
  - [Serilog.Enrichers.Demystify](https://github.com/nblumhardt/serilog-enrichers-demystify) - `WithDemystifiedStackTraces()`
  - [Serilog.Enrichers.CorrelationId](https://github.com/ekmsystems/serilog-enrichers-correlation-id) - `WithCorrelationId()` will add a `CorrelationId` property to produced events
+ - [Serilog.Enrichers.ClientInfo](https://github.com/mo-esmp/serilog-enrichers-clientinfo) - `WithClientIp()` and `WithClientAgent()` will add properties with client IP and UserAgent
