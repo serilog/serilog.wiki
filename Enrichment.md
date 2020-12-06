@@ -62,3 +62,4 @@ Other interesting enrichers:
  - [Serilog.Web.Classic](https://github.com/serilog-web/classic) - `WithHttpRequestId()` and many other enrichers useful in classic ASP.NET applications
  - [Serilog.Exceptions](https://github.com/RehanSaeed/Serilog.Exceptions) - `WithExceptionDetails()` adds additional structured properties from exceptions
  - [Serilog.Enrichers.Demystify](https://github.com/nblumhardt/serilog-enrichers-demystify) - `WithDemystifiedStackTraces()`
+ - [Serilog.Enrichers.CorrelationId](https://github.com/ekmsystems/serilog-enrichers-correlation-id) - `WithCorrelationId()` will add a `CorrelationId` property to produced events
