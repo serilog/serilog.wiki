@@ -17,7 +17,7 @@ Types are in the Serilog namespace.
 using Serilog;
 ```
 
-A `Logger` is created using `LoggerConfiguration`.
+The root `Logger` is created using `LoggerConfiguration`.
 
 ```csharp
 using var log = new LoggerConfiguration()
