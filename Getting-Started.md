@@ -50,10 +50,10 @@ The complete example below shows logging in a simple console application, with e
 
 At a shell prompt in the project directory, type:
 
-```powershell
-dotnet add package Serilog
-dotnet add package Serilog.Sinks.Console
-dotnet add package Serilog.Sinks.File
+```shell
+$ dotnet add package Serilog
+$ dotnet add package Serilog.Sinks.Console
+$ dotnet add package Serilog.Sinks.File
 ```
 
 **3. Add the following code to `Program.cs`**
