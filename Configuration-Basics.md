@@ -1,4 +1,4 @@
-Serilog uses a simple **C# API** to configure logging. When external configuration is desirable it can be mixed in sparingly using the [Serilog.Settings.AppSettings](https://github.com/serilog/serilog-settings-appsettings) package (.NET Framework) or [Serilog.Settings.Configuration](https://github.com/serilog/serilog-settings-configuration) package (.NET Core).
+Serilog uses a simple **C# API** to configure logging. When external configuration is desirable it can be mixed in (sparingly) using the [Serilog.Settings.AppSettings](https://github.com/serilog/serilog-settings-appsettings) package (.NET Framework) or [Serilog.Settings.Configuration](https://github.com/serilog/serilog-settings-configuration) package (.NET Core).
 
 ## Creating a logger
 
@@ -7,6 +7,9 @@ Loggers are created using a `LoggerConfiguration` object:
 ```csharp
 Log.Logger = new LoggerConfiguration().CreateLogger();
 Log.Information("No one listens to me!");
+
+// Finally, once just before the application exits...
+Log.CloseAndFlush();
 ```
 
 The example above will create a logger that does not record events anywhere. To see log events, a _sink_ must be configured.
@@ -17,9 +20,9 @@ Log event sinks generally record log events to some external representation, typ
 
 This example will use the [console sink](https://github.com/serilog/serilog-sinks-console) package, which pretty-prints log data, and the [file sink](https://github.com/serilog/serilog-sinks-file) package, which writes log events to a set of date-stamped text files.
 
-```powershell
-Install-Package Serilog.Sinks.Console
-Install-Package Serilog.Sinks.File
+```shell
+$ dotnet add package Serilog.Sinks.Console
+$ dotnet add package Serilog.Sinks.File
 ```
 
 Sinks are configured using the `WriteTo` configuration object.
