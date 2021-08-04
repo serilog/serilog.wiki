@@ -40,11 +40,17 @@ There are three JSON formatters provided by the Serilog project:
  * `Serilog.Formatting.Compact.CompactJsonFormatter` - A newer, more space-efficient JSON formatter shipped in [Serilog.Formatting.Compact](https://github.com/serilog/serilog-formatting-compact).
  * `Serilog.Formatting.Compact.RenderedCompactJsonFormatter` - Also shipped in [Serilog.Formatting.Compact](https://github.com/serilog/serilog-formatting-compact), this formatter pre-renders [message templates](https://messagetemplates.org) into text.
 
-Custom JSON formatters can be built around the `JsonValueFormatter` class included in Serilog. For some details see [this blog post](https://nblumhardt.com/2016/07/serilog-2-0-json-improvements/).
+## Flexible formatting with `ExpressionTemplate`
 
-## Custom text formatters
+The [Serilog.Expressions](https://github.com/serilog/serilog-expressions) package includes the `ExpressionTemplate` class for [more sophisticated text](https://nblumhardt.com/2021/06/customize-serilog-text-output/) and [JSON formatting](https://nblumhardt.com/2021/06/customize-serilog-json-output/). Expression templates can include conditional blocks, repeated sections, computations over event properties, and custom formatting functions.
+
+`ExpressionTemplate` implements `ITextFormatter`, so it works with any text-based Serilog sink, including `Console` (with ANSI color themes), `File`, `Debug`, and `Email`.
+
+## Custom formatters
 
 Both plain text and JSON formatting are implemented using the `ITextFormatter` interface. Implementations of this interface can format log events into any text-based format.
+
+Custom JSON formatters can be built around the `JsonValueFormatter` class included in Serilog. For some details see [this blog post](https://nblumhardt.com/2016/07/serilog-2-0-json-improvements/).
 
 ## Format providers
 
