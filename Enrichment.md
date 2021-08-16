@@ -64,3 +64,4 @@ Other interesting enrichers:
  - [Serilog.Enrichers.Demystify](https://github.com/nblumhardt/serilog-enrichers-demystify) - `WithDemystifiedStackTraces()`
  - [Serilog.Enrichers.CorrelationId](https://github.com/ekmsystems/serilog-enrichers-correlation-id) - `WithCorrelationId()` will add a `CorrelationId` property to produced events
  - [Serilog.Enrichers.ClientInfo](https://github.com/mo-esmp/serilog-enrichers-clientinfo) - `WithClientIp()` and `WithClientAgent()` will add properties with client IP and UserAgent
+ - [Serilog.Enrichers.ExcelDna](https://github.com/augustoproiete/serilog-enrichers-exceldna) - `WithXllPath()` and many other enrichers useful in Excel-DNA add-ins
