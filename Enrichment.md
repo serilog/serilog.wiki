@@ -66,3 +66,4 @@ Other interesting enrichers:
  - [Serilog.Enrichers.ClientInfo](https://github.com/mo-esmp/serilog-enrichers-clientinfo) - `WithClientIp()` and `WithClientAgent()` will add properties with client IP and UserAgent
  - [Serilog.Enrichers.ExcelDna](https://github.com/augustoproiete/serilog-enrichers-exceldna) - `WithXllPath()` and many other enrichers useful in Excel-DNA add-ins
  - [Serilog.Enrichers.Sensitive](https://github.com/serilog-contrib/Serilog.Enrichers.Sensitive) - `WithSensitiveDataMasking()` masks sensitive data in log events
+ - [Serilog.Enrichers.GlobalLogContext](https://github.com/augustoproiete/serilog-enrichers-globallogcontext) - `FromGlobalLogContext()` adds properties from the "global context" that can be added dynamically
