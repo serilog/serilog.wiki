@@ -25,6 +25,7 @@
 ## The community
 
 * [Contributing](https://github.com/serilog/serilog/blob/dev/CONTRIBUTING.md)
+* [StackOverflow](https://stackoverflow.com/questions/tagged/serilog)
 * [Gitter](https://gitter.im/serilog/serilog)
 * [Google Forum](https://groups.google.com/forum/#!forum/serilog)
 * [[Community projects|Community-Projects]]
