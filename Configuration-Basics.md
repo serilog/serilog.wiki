@@ -166,3 +166,6 @@ Log.Logger = new LoggerConfiguration()
 ```
 
 For scenarios not handled well by sub-loggers, it's fine to create multiple independent top-level pipelines. Only one pipeline can be assigned to `Log.Logger`, but your app can use as many additional `ILogger` instances as it requires.
+
+Note that destructuring policies will not have an effect if they are specified
+inside Logger extension since sub-loggers work with already created LogEvent.
