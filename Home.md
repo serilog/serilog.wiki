@@ -10,7 +10,7 @@ Unlike other logging libraries for .NET, parameters passed along with log messag
 var input = new { Latitude = 25, Longitude = 134 };
 var time = 34;
 
-log.Information("Processed {@SensorInput} in {TimeMS:000} ms.", input, time);
+log.Information("Processed {@SensorInput} in {TimeMS:000} ms", input, time);
 ```
 
 Serilog message templates use a simple DSL that extends the regular .NET format strings. Properties are named within the message template, and matched positionally with the arguments provided to the log method.
@@ -29,5 +29,5 @@ The `@` operator in front of `SensorInput` instructs Serilog to preserve the str
 The `:000` segment following `TimeMS` is a standard .NET format string that affects how the property is rendered (not how it is captured). The standard console sink included with Serilog will render the above message as:
 
 ```
-09:14:22 [Information] Processed { Latitude: 25, Longitude: 134 } in 034 ms. 
+09:14:22 [Information] Processed { Latitude: 25, Longitude: 134 } in 034 ms
 ```
