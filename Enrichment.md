@@ -62,8 +62,7 @@ Other interesting enrichers:
  - [Serilog.Web.Classic](https://github.com/serilog-web/classic) - `WithHttpRequestId()` and many other enrichers useful in classic ASP.NET applications
  - [Serilog.Exceptions](https://github.com/RehanSaeed/Serilog.Exceptions) - `WithExceptionDetails()` adds additional structured properties from exceptions
  - [Serilog.Enrichers.Demystify](https://github.com/nblumhardt/serilog-enrichers-demystify) - `WithDemystifiedStackTraces()`
- - [Serilog.Enrichers.CorrelationId](https://github.com/ekmsystems/serilog-enrichers-correlation-id) - `WithCorrelationId()` will add a `CorrelationId` property to produced events
- - [Serilog.Enrichers.ClientInfo](https://github.com/mo-esmp/serilog-enrichers-clientinfo) - `WithClientIp()` and `WithClientAgent()` will add properties with client IP and UserAgent
+ - [Serilog.Enrichers.ClientInfo](https://github.com/mo-esmp/serilog-enrichers-clientinfo) -  `WithClientIp()`, `WithCorrelationId()` and `WithRequestHeader("header-name")` will add properties with client IP, correlation id and HTTP request header value
  - [Serilog.Enrichers.ExcelDna](https://github.com/augustoproiete/serilog-enrichers-exceldna) - `WithXllPath()` and many other enrichers useful in Excel-DNA add-ins
  - [Serilog.Enrichers.Sensitive](https://github.com/serilog-contrib/Serilog.Enrichers.Sensitive) - `WithSensitiveDataMasking()` masks sensitive data in log events
  - [Serilog.Enrichers.GlobalLogContext](https://github.com/augustoproiete/serilog-enrichers-globallogcontext) - `FromGlobalLogContext()` adds properties from the "global context" that can be added dynamically
