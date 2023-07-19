@@ -17,7 +17,7 @@ A number of built-in properties can appear in output templates:
 
  * `Exception` - The full exception message and stack trace, formatted across multiple lines. Empty if no exception is associated with the event.
  * `Level` - The log event level, formatted as the full level name. For more compact level names, use a format such as `{Level:u3}` or `{Level:w3}` for three-character upper- or lowercase level names, respectively.
- * `Message` - The log event's message, rendered as plain text. The `:l` format specifier switches of quoting of strings, and `:j` uses JSON-style rendering for any embedded structured data.
+ * `Message` - The log event's message, rendered as plain text. The `:l` format specifier switches off quoting of strings, and `:j` uses JSON-style rendering for any embedded structured data.
  * `NewLine` - A property with the value of `System.Environment.NewLine`.
  * `Properties` - All event property values that don't appear elsewhere in the output. Use the `:j` format to use JSON rendering.
  * `Timestamp` - The event's timestamp, as a `DateTimeOffset`.
