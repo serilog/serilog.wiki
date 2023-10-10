@@ -46,7 +46,7 @@ The complete example below shows logging in a simple console application, with e
 
 **1. Create a new Console Application project**
 
-**2. Install the core Serilog package and the [console sink](https://github.com/serilog/serilog-sinks-console)**
+**2. Install the core Serilog package, [console sink](https://github.com/serilog/serilog-sinks-console) and [file sink](https://github.com/serilog/serilog-sinks-file)****
 
 At a shell prompt in the project directory, type:
 
