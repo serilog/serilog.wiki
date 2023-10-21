@@ -46,7 +46,7 @@ The complete example below shows logging in a simple console application, with e
 
 **1. Create a new Console Application project**
 
-**2. Install the core Serilog package, [console sink](https://github.com/serilog/serilog-sinks-console) and [file sink](https://github.com/serilog/serilog-sinks-file)**
+**2. Install the core Serilog package, [`Console` sink](https://github.com/serilog/serilog-sinks-console) and [`File` sink](https://github.com/serilog/serilog-sinks-file)**
 
 At a shell prompt in the project directory, type:
 
@@ -62,34 +62,31 @@ $ dotnet add package Serilog.Sinks.File
 using System;
 using Serilog;
 
-namespace SerilogExample
+class Program
 {
-    class Program
+    static async Task Main()
     {
-        static void Main()
+        Log.Logger = new LoggerConfiguration()
+            .MinimumLevel.Debug()
+            .WriteTo.Console()
+            .WriteTo.File("logs/myapp.txt", rollingInterval: RollingInterval.Day)
+            .CreateLogger();
+
+        Log.Information("Hello, world!");
+
+        int a = 10, b = 0;
+        try
         {
-            Log.Logger = new LoggerConfiguration()
-                .MinimumLevel.Debug()
-                .WriteTo.Console()
-                .WriteTo.File("logs/myapp.txt", rollingInterval: RollingInterval.Day)
-                .CreateLogger();
-
-            Log.Information("Hello, world!");
-
-            int a = 10, b = 0;
-            try
-            {
-                Log.Debug("Dividing {A} by {B}", a, b);
-                Console.WriteLine(a / b);
-            }
-            catch (Exception ex)
-            {
-                Log.Error(ex, "Something went wrong");
-            }
-            finally
-            {
-                Log.CloseAndFlush();
-            }
+            Log.Debug("Dividing {A} by {B}", a, b);
+            Console.WriteLine(a / b);
+        }
+        catch (Exception ex)
+        {
+            Log.Error(ex, "Something went wrong");
+        }
+        finally
+        {
+            await Log.CloseAndFlushAsync();
         }
     }
 }
@@ -98,5 +95,3 @@ namespace SerilogExample
 **4. Run the program**
 
 ![Serilog Getting Started Example](https://raw.githubusercontent.com/nblumhardt/images/master/serilog-getting-started-example.png)
-
-
