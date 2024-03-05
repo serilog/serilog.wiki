@@ -21,6 +21,8 @@ A number of built-in properties can appear in output templates:
  * `NewLine` - A property with the value of `System.Environment.NewLine`.
  * `Properties` - All event property values that don't appear elsewhere in the output. Use the `:j` format to use JSON rendering.
  * `Timestamp` - The event's timestamp, as a `DateTimeOffset`.
+ * `TraceId` - The id of the trace that was active when the event was created, if any.
+ * `SpanId` - The id of the span that was active when the event was created, if any.
 
 Properties from events, including those attached using enrichers, can also appear in the output template.
 
