@@ -1,5 +1,5 @@
 
-Serilog provides _sinks_ for writing log events to storage in various formats. Many of the sinks listed below are developed and supported by the wider Serilog community; please direct questions and issues to the relevant repository.
+Serilog uses _sinks_ for writing log events to storage in various formats. Many of the sinks listed below are developed and supported by the wider Serilog community; please direct questions and issues to the relevant repository.
 
 More sinks can be found by searching within the [`serilog` tag on NuGet](https://www.nuget.org/packages?q=Tags%3A%22serilog%22).
  
@@ -60,7 +60,6 @@ More sinks can be found by searching within the [`serilog` tag on NuGet](https:/
 [Logify](https://github.com/DevExpress/Logify.Alert.Clients/tree/develop/dotnet/Logify.Alert.Serilog) | `LogifyAlert` | [Logify.Alert.Serilog](https://www.nuget.org/packages/Logify.Alert.Serilog/) <br/>  ![NuGet Version](https://buildstats.info/nuget/Logify.Alert.Serilog)  |
 [Logmatic.io](https://github.com/logmatic/serilog-sinks-logmatic) | `Logmatic` |[Serilog.Sinks.Logmatic](https://nuget.org/packages/serilog.sinks.logmatic) <br/>  ![NuGet Version](https://buildstats.info/nuget/serilog.sinks.logmatic)  |
 [Loggr](https://github.com/serilog/serilog-sinks-loggr) | `Loggr` | [Serilog.Sinks.Loggr](https://nuget.org/packages/serilog.sinks.loggr) <br/>  ![NuGet Version](https://buildstats.info/nuget/serilog.sinks.loggr)  |
-[MariaDB](https://github.com/TeleSoftas/serilog-sinks-mariadb) | `MariaDB` | [Serilog.Sinks.MariaDB](https://nuget.org/packages/serilog.sinks.mariadb) <br/>  ![NuGet Version](https://buildstats.info/nuget/serilog.sinks.mariadb) |
 [Marten](https://github.com/jokokko/serilog-sinks-marten) | `Marten` | [Serilog.Sinks.Marten](https://nuget.org/packages/serilog.sinks.marten) <br/>  ![NuGet Version](https://buildstats.info/nuget/serilog.sinks.marten)  |
 [MEL `ILogger`](https://github.com/TinyBlueRobots/Serilog.Sinks.ILogger) | `ILogger` | [Serilog.Sinks.ILogger](https://www.nuget.org/packages/Serilog.Sinks.ILogger/) <br/> ![NuGetVersion](https://buildstats.info/nuget/serilog.sinks.ILogger) |
 [Microsoft Teams](https://github.com/serilog-contrib/serilog-sinks-teams) | `MicrosoftTeams` | [Serilog.Sinks.MicrosoftTeams](https://www.nuget.org/packages/Serilog.Sinks.MicrosoftTeams/) <br/> ![NuGet Version](https://buildstats.info/nuget/Serilog.Sinks.MicrosoftTeams) |
