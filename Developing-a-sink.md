@@ -65,6 +65,21 @@ public static class MySinkExtensions
 }
 ```
 
+These extension methods also drive JSON configuration. When configuring from e.g. `appsettings.json`, some deployment models require adding the assembly containing the extension method class to the `Using` directive:
+
+```json
+{
+  "Serilog": {
+    "MinimumLevel": "Information",
+    "Using": [ "Example.SimpleSink" ],
+    "WriteTo":
+      [
+        { "Name": "MySink" }
+      ]
+  }
+}
+```
+
 ### Using the sink
 
 As seen in [Configuration Basics](https://github.com/serilog/serilog/wiki/Configuration-Basics) the new sink can be configured as follows.
