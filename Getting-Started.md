@@ -1,10 +1,10 @@
 ## Installing from NuGet
 
-The core logging package is [Serilog](http://nuget.org/packages/serilog). The supported platforms are .NET/.NET Core, .NET Framework 4.5+, Windows (8/WinRT/Universal+) and Windows Phone 8+.
+The core logging package for all platforms is [Serilog](http://nuget.org/packages/serilog). Sinks (output destinations) are packaged separately.
 
 ```
-$ dotnet add package Serilog
-$ dotnet add package Serilog.Sinks.Console
+dotnet add package Serilog
+dotnet add package Serilog.Sinks.Console
 ```
 
 Browse the [Serilog tag on NuGet](http://nuget.org/packages?q=Tags%3A%22serilog%22%22) to see the available sinks, extensions and related third-party packages.
@@ -46,14 +46,18 @@ The complete example below shows logging in a simple console application, with e
 
 **1. Create a new Console Application project**
 
+```
+dotnet new console -n SerilogDemo
+```
+
 **2. Install the core Serilog package, [`Console` sink](https://github.com/serilog/serilog-sinks-console) and [`File` sink](https://github.com/serilog/serilog-sinks-file)**
 
 At a shell prompt in the project directory, type:
 
 ```shell
-$ dotnet add package Serilog
-$ dotnet add package Serilog.Sinks.Console
-$ dotnet add package Serilog.Sinks.File
+dotnet add package Serilog
+dotnet add package Serilog.Sinks.Console
+dotnet add package Serilog.Sinks.File
 ```
 
 **3. Add the following code to `Program.cs`**
@@ -62,36 +66,34 @@ $ dotnet add package Serilog.Sinks.File
 using System;
 using Serilog;
 
-class Program
+Log.Logger = new LoggerConfiguration()
+    .MinimumLevel.Debug()
+    .WriteTo.Console()
+    .WriteTo.File("logs/myapp.txt", rollingInterval: RollingInterval.Day)
+    .CreateLogger();
+
+Log.Information("Hello, world!");
+
+int a = 10, b = 0;
+try
 {
-    static async Task Main()
-    {
-        Log.Logger = new LoggerConfiguration()
-            .MinimumLevel.Debug()
-            .WriteTo.Console()
-            .WriteTo.File("logs/myapp.txt", rollingInterval: RollingInterval.Day)
-            .CreateLogger();
-
-        Log.Information("Hello, world!");
-
-        int a = 10, b = 0;
-        try
-        {
-            Log.Debug("Dividing {A} by {B}", a, b);
-            Console.WriteLine(a / b);
-        }
-        catch (Exception ex)
-        {
-            Log.Error(ex, "Something went wrong");
-        }
-        finally
-        {
-            await Log.CloseAndFlushAsync();
-        }
-    }
+    Log.Debug("Dividing {A} by {B}", a, b);
+    Console.WriteLine(a / b);
+}
+catch (Exception ex)
+{
+    Log.Error(ex, "Something went wrong");
+}
+finally
+{
+    await Log.CloseAndFlushAsync();
 }
 ```
 
 **4. Run the program**
+
+```
+dotnet run
+```
 
 ![Serilog Getting Started Example](https://raw.githubusercontent.com/nblumhardt/images/master/serilog-getting-started-example.png)
